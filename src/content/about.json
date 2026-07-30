@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "headline": "Going the distance to make a difference",
+    "paragraphs": [
+      "Endless Love Outreach Ministry (ELOM) is a multifaceted subsidiary of Kings Praise Church International Incorporated &mdash; a nonprofit, tax-exempt faith-based organization. ELOM&apos;s mission is to contribute to people&apos;s holistic development: body, mind, and spirit.",
+      "The ministry is passionate about spreading Christ&apos;s gospel in words and deeds. It has spawned a variety of charitable activities including free marriage and family counseling, a mentoring program for teenagers and young adults, and donations for the disabled and less privileged.",
+      "ELOM collaborates with religious bodies, organizations, companies, and individuals to meet community needs. We are committed to &ldquo;going the distance&rdquo; to make a difference, one life at a time &mdash; reaching beyond the church walls to assist people in need throughout the Dallas-Fort Worth communities and rural areas across the globe."
+    ]
+  },
+  "mission": {
+    "statement": "&ldquo;To give opportunity to many by promoting education and skills development, financial independence, providing shelter, promoting the fear of God and regard for authority and the law, and the general peaceful coexistence in society to alleviate poverty and reduce the incarceration rate.&rdquo;",
+    "body": [
+      "Gangs, drugs, and related crime are a significant threat to public safety in the minority community of the Dallas area. Youths are at risk of not being educated or skillful and invariably being addicted to drugs, joining gangs, and being incarcerated. ELOM proactively prevents these risky behaviors by delivering free mentoring and counseling services to youth and their families, along with educational and vocational scholarship incentives.",
+      "We are currently working on starting transitional accommodation for those released from prison, where they can learn skills to help them cope in society and reduce the chance of being incarcerated again."
+    ]
+  },
+  "vision": {
+    "headline": "Our vision",
+    "subtitle": "ELOM has nurtured the dream to improve the lives of rural women, orphans, less privileged children, and families in the DFW area and the world&apos;s developing countries.",
+    "items": [
+      {
+        "title": "Relief Center",
+        "description": "Build and manage a temporary residential home in the DFW area equipped with a counseling unit, training center, and manufacturing unit for women in distress &mdash; giving them a safe place to recoup, regain strength, and bounce back to society."
+      },
+      {
+        "title": "Global Healthcare",
+        "description": "Build and equip healthcare facilities in rural villages of Africa and other developing countries, starting with maternities and pediatric centers. Our vision is written and made plain."
+      }
+    ]
+  },
+  "timeline": [
+    { "year": "2010", "event": "Endless Love Outreach Ministry founded by Emem Essien as a subsidiary of Kings Praise Church International Incorporated." },
+    { "year": "2012", "event": "Launched free marriage and family counseling services for the DFW community." },
+    { "year": "2015", "event": "Established the Youth Circle structured support group for youth ages 9&ndash;18." },
+    { "year": "2019", "event": "Launched Thrive monthly seminars addressing at-risk behaviors in partnership with local sheriffs and counselors." },
+    { "year": "2021", "event": "Expanded internationally, partnering with organizations in Zimbabwe, Uganda, Nigeria, and Equatorial Guinea." },
+    { "year": "2024", "event": "Awarded 50+ scholarship incentives; began planning the Relief Center for women in distress." }
+  ],
+  "team": {
+    "headline": "The people behind the work",
+    "subtitle": "Dedicated servants leading with faith, compassion, and a commitment to making a difference in the community and beyond.",
+    "members": [
+      {
+        "name": "Emem Essien",
+        "role": "CEO &mdash; Marriage and Family Counselor",
+        "description": "A servant leader, trained marriage and family counselor, mentor, emerging author, gospel minister, and philanthropist. She oversees the general functioning of the ministry and has ignited a passion in people to share God&apos;s love with those in need.",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "name": "Dr. Henny Mbosowo",
+        "role": "Head Counselor",
+        "description": "Leads the counseling department, providing professional guidance for marriage, family, teen, and premarital counseling services.",
+        "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "name": "Alice Thomas Ibokette (NP)",
+        "role": "Health and Wellness Coordinator",
+        "description": "A Nurse Practitioner coordinating all health education and awareness programs at the center and during outreaches.",
+        "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "name": "Beatrice Chitunda",
+        "role": "Event Coordination and General Administration",
+        "description": "Manages event logistics and general administrative operations for the ministry.",
+        "image": "https://images.unsplash.com/photo-1580489944761-15a19c6547da?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "name": "Jemima Nduonyi",
+        "role": "Public Relations Officer / Love Harbor Coordinator",
+        "description": "Coordinates donations, volunteer services, and public communication for the ministry.",
+        "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=400&auto=format&fit=crop"
+      },
+      {
+        "name": "Mr. Joseph Ibokette",
+        "role": "Patron",
+        "description": "Serves as patron, providing guidance and support for the ministry&apos;s mission and activities.",
+        "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop"
+      }
+    ]
+  },
+  "partners": [
+    { "name": "King&apos;s Praise Church International", "description": "Parent organization" },
+    { "name": "Manna Plus Group LLC", "description": "Corporate partner" },
+    { "name": "Bernadette Wings of Hope", "description": "Zimbabwe" },
+    { "name": "Bethlehem Foundation", "description": "Lagos, Nigeria" },
+    { "name": "Yahweh Children&apos;s Ministry", "description": "Uganda" },
+    { "name": "Generous Individuals", "description": "Community supporters" }
+  ]
+}

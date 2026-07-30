@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "stat": "500+",
+    "statLabel": "youth mentored",
+    "tagline": "Serving the body, spirit, and soul since 2010",
+    "description": "Endless Love Outreach Ministry spreads Christ&apos;s gospel in words and deeds through mentoring, counseling, scholarships, and community outreach across the Dallas-Fort Worth area and beyond."
+  },
+  "mission": {
+    "headline": "Holistic development — body, mind, and spirit",
+    "body": "Endless Love Outreach Ministry (ELOM) is a subsidiary of Kings Praise Church International Incorporated — a nonprofit, tax-exempt faith-based organization. We are committed to spreading Christ&apos;s gospel in words and deeds through charitable activities, counseling, mentoring, and community outreach across the Dallas-Fort Worth area and beyond."
+  },
+  "cta": {
+    "headline": "Your gift makes this possible",
+    "body": "Every donation helps us reach more lives with the love of Christ."
+  },
+  "programs": [
+    {
+      "title": "Counseling & Mentoring",
+      "description": "Free marriage and family counseling, teen counseling, relationship guidance, premarital counseling, and Mind Guide mentoring services for youth and families.",
+      "impact": "500+ youth mentored",
+      "image": "https://images.unsplash.com/photo-1573497620053-e6192c98c9b2?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Scholarship Incentives",
+      "description": "College and vocational scholarship incentives for youth in the community, promoting literacy, skills development, and financial independence.",
+      "impact": "50+ scholarships awarded",
+      "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "Youth Intervention",
+      "description": "Youth Circle (ages 9–18) and Thrive seminars addressing at-risk behaviors, drugs, gangs, and incarceration through mentorship with community partners and sheriffs.",
+      "impact": "Weekly support groups",
+      "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "title": "International Missions",
+      "description": "Partnering with nonprofits in Zimbabwe, Uganda, Nigeria, and Equatorial Guinea to deliver help to orphanages, women&apos;s shelters, and communities in need.",
+      "impact": "6 partner countries",
+      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=800&auto=format&fit=crop"
+    }
+  ]
+}
