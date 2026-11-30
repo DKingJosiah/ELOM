@@ -2,7 +2,7 @@ import { Link, createFileRoute } from '@tanstack/react-router'
 import { motion } from 'motion/react'
 import { springGentle } from '../lib/animations'
 
-export const Route = createFileRoute('/404')({
+export const Route = createFileRoute('/$$')({
   head: () => ({
     meta: [
       { title: 'Page Not Found — Endless Love Outreach Ministry' },
@@ -34,7 +34,7 @@ function NotFound() {
         <div className="flex flex-wrap justify-center gap-4 mt-10">
           <Link
             to="/"
-            className="focus-ring inline-flex items-center gap-2 bg-text text-white hover:bg-text/80 px-6 py-3 rounded-xl text-sm font-medium transition-all"
+            className="focus-ring inline-flex items-center gap-2 bg-coral text-white hover:bg-coral-hover px-6 py-3 rounded-xl text-sm font-medium transition-all"
           >
             Go home
           </Link>

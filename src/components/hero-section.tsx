@@ -8,17 +8,20 @@ const { hero } = home
 export function HeroSection() {
   return (
     <section className="relative min-h-[90dvh] flex items-center bg-surface overflow-hidden" aria-label="Hero">
-      <div className="absolute inset-0 bg-gradient-to-b from-accent-light/40 to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-b from-coral-soft/60 to-transparent pointer-events-none" />
 
       <div className="container-main relative z-10 w-full pt-28 pb-20 md:pt-40 md:pb-28">
+        <h1 className="sr-only">
+          {`Endless Love Outreach Ministry (ELOM) — ${hero.stat} ${hero.statLabel}`}
+        </h1>
         <div className="max-w-3xl">
           <motion.div
             initial={{ opacity: 0, x: -12 }}
             animate={{ opacity: 1, x: 0 }}
             transition={springGentle}
           >
-            <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-accent-light/50 text-accent text-xs font-medium rounded-full">
-              <span className="w-1.5 h-1.5 rounded-full bg-accent" aria-hidden="true" />
+            <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-coral-soft text-coral-ink text-xs font-medium rounded-full">
+              <span className="w-1.5 h-1.5 rounded-full bg-coral" aria-hidden="true" />
               501(c)(3) Faith-Based Nonprofit
             </span>
           </motion.div>
@@ -67,7 +70,7 @@ export function HeroSection() {
           >
             <Link
               to="/donate"
-              className="focus-ring inline-flex items-center gap-2 bg-accent hover:bg-accent-hover text-white px-6 py-3 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
+              className="focus-ring inline-flex items-center gap-2 bg-coral hover:bg-coral-hover text-white px-6 py-3 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
             >
               Make a donation
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" className="text-white/70" aria-hidden="true">

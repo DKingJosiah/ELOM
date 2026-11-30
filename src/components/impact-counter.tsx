@@ -10,7 +10,7 @@ export function ImpactCounter({ variant = 'dark' }: ImpactProps) {
   const isLight = variant === 'light'
 
   return (
-    <section className={`py-24 md:py-32 ${isLight ? 'bg-surface' : 'bg-[#1C1917]'}`}>
+    <section className={`py-24 md:py-32 ${isLight ? 'bg-surface' : 'bg-surface-inverse'}`}>
       <div className="container-main">
         <motion.div
           initial="hidden"
@@ -21,8 +21,8 @@ export function ImpactCounter({ variant = 'dark' }: ImpactProps) {
           <div className="relative pl-10 md:pl-14">
             <div className={`absolute left-0 top-0 bottom-0 w-px ${isLight ? 'bg-border' : 'bg-border-light/40'}`} />
             <div className={`absolute left-0 top-0 bottom-0 w-[3px] ${isLight ? 'bg-border/30' : 'bg-border-light/15'}`} style={{ left: '2px' }} />
-            <div className="absolute left-[-4px] top-0 w-2 h-2 rounded-full bg-accent" />
-            <div className="absolute left-[-4px] bottom-0 w-2 h-2 rounded-full bg-accent" />
+            <div className="absolute left-[-4px] top-0 w-2 h-2 rounded-full bg-coral" />
+            <div className="absolute left-[-4px] bottom-0 w-2 h-2 rounded-full bg-coral" />
 
             <motion.div variants={stagger} className="space-y-0">
               <motion.div variants={fadeIn} transition={springGentle}>
@@ -51,7 +51,7 @@ export function ImpactCounter({ variant = 'dark' }: ImpactProps) {
                     variants={fadeInLeft}
                     transition={{ ...springGentle, delay: i * 0.1 }}
                     className="flex items-start gap-4 md:gap-6 pb-5 border-b"
-                    style={{ borderBottomWidth: '0.5px', borderColor: isLight ? 'var(--color-border)' : 'rgba(220, 201, 166, 0.2)' }}
+                    style={{ borderBottomWidth: '0.5px', borderColor: isLight ? 'var(--color-border)' : 'rgba(207, 230, 234, 0.25)' }}
                   >
                     <span className={`font-mono text-lg md:text-xl tabular-nums tracking-tight shrink-0 w-20 text-right ${isLight ? 'text-accent' : 'text-accent-light'}`}>
                       {item.value.padStart?.(8, '\u00A0') ?? item.value}

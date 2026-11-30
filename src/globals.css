@@ -6,21 +6,59 @@
   --font-sans: "Inter Variable", sans-serif;
   --font-display: "Fraunces Variable", serif;
 
-  --color-surface: #FAF7F2;
-  --color-surface-secondary: #F2EDE4;
-  --color-surface-tertiary: #ECE5D9;
-  --color-surface-inverse: #2C2724;
+  /* 60% — neutral ground */
+  --color-surface: #E8ECEF;
+  --color-surface-secondary: #DFE5E9;
+  --color-surface-tertiary: #D2DBE1;
+  --color-surface-inverse: #0F5560;
 
-  --color-text: #1C1917;
-  --color-text-secondary: #8C8176;
+  /* 30% — ocean teal: type, primary actions, dark sections */
+  --color-text: #0F5560;
+  --color-text-secondary: #4E6A70;
+  --color-primary: #0F5560;
+  --color-primary-hover: #0B434C;
+  --color-accent: #0F5560;
+  --color-accent-hover: #0B434C;
+  --color-accent-light: #CFE6EA;
+  --color-accent-dark: #0A3A42;
 
-  --color-accent: #8B5E3C;
-  --color-accent-hover: #2F4538;
-  --color-accent-light: #F0E6DB;
-  --color-accent-dark: #6B4528;
+  /* 10% — coral signal, used sparingly */
+  --color-coral: #FF6A4D;
+  --color-coral-hover: #E8553A;
+  --color-coral-soft: #FFE7E1;
+  --color-coral-ink: #B03A1E;
 
-  --color-border: #C9A876;
-  --color-border-light: #DCC9A6;
+  /* hairlines, never a fill */
+  --color-border: #C2CFD6;
+  --color-border-light: #D5DFE5;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --color-surface: #071F25;
+  --color-surface-secondary: #0A2A31;
+  --color-surface-tertiary: #0E353E;
+  --color-surface-inverse: #0B2F36;
+  --color-text: #E8ECEF;
+  --color-text-secondary: #A3BCC2;
+  --color-primary: #1F7784;
+  --color-primary-hover: #2C8A99;
+  --color-accent: #8FD6E1;
+  --color-accent-hover: #AEE4EC;
+  --color-accent-light: #BFE6ED;
+  --color-accent-dark: #6FC3D0;
+  --color-coral: #FF8168;
+  --color-coral-soft: #3A2019;
+  --color-coral-ink: #FFA38F;
+  --color-border: #2A525C;
+  --color-border-light: #1C414A;
 }
 
 * {

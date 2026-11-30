@@ -5,27 +5,33 @@ import { fadeIn, springGentle } from '../lib/animations'
 const children = [
   {
     name: 'Hope',
-    image: 'https://images.unsplash.com/photo-1607453998779-0d4f0c9f2b5e?q=80&w=600&auto=format&fit=crop',
+    image:
+      'https://images.unsplash.com/photo-1519457431-44ccd64a579b?q=80&w=600&auto=format&fit=crop&crop=faces',
   },
   {
     name: 'Faith',
-    image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=600&auto=format&fit=crop',
+    image:
+      'https://images.unsplash.com/photo-1472162072942-cd5147eb3902?q=80&w=600&auto=format&fit=crop&crop=faces',
   },
   {
     name: 'Joy',
-    image: 'https://images.unsplash.com/photo-1542810634-71277ad95dde?q=80&w=600&auto=format&fit=crop',
+    image:
+      'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=600&auto=format&fit=crop&crop=faces',
   },
   {
     name: 'Grace',
-    image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&auto=format&fit=crop',
+    image:
+      'https://images.unsplash.com/photo-1497486751825-1233686d5d80?q=80&w=600&auto=format&fit=crop&crop=faces',
   },
   {
     name: 'Peace',
-    image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=600&auto=format&fit=crop',
+    image:
+      'https://images.unsplash.com/photo-1503919545889-aef636e10ad4?q=80&w=600&auto=format&fit=crop',
   },
   {
     name: 'Love',
-    image: 'https://images.unsplash.com/photo-1580489944761-15a19c6547da?q=80&w=600&auto=format&fit=crop',
+    image:
+      'https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?q=80&w=600&auto=format&fit=crop',
   },
 ]
 
@@ -79,18 +85,6 @@ function TiltCard({
             height={800}
             className="h-full w-full transition-all duration-700 group-hover:scale-110"
           />
-        </div>
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-          style={{ transform: 'translateZ(30px)' }}
-        />
-        <div
-          className="absolute bottom-0 left-0 right-0 p-4 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500"
-          style={{ transform: 'translateZ(40px)' }}
-        >
-          <span className="text-white text-sm font-medium">
-            {child.name}
-          </span>
         </div>
       </div>
     </motion.div>

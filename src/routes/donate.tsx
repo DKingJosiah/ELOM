@@ -111,7 +111,7 @@ function Donate() {
                   }}
                   className={`focus-ring py-3 rounded-xl text-sm font-medium transition-all active:scale-[0.97] ${
                     selected === a && !custom
-                      ? 'bg-text text-white'
+                      ? 'bg-coral text-white'
                       : 'bg-surface-secondary text-text-secondary hover:bg-surface-tertiary'
                   }`}
                 >
@@ -153,7 +153,7 @@ function Donate() {
             type="button"
             onClick={handleDonate}
             disabled={redirecting}
-            className="focus-ring w-full mt-6 bg-text hover:bg-text/80 disabled:opacity-50 disabled:cursor-not-allowed text-white py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
+            className="focus-ring w-full mt-6 bg-coral hover:bg-coral-hover disabled:opacity-50 disabled:cursor-not-allowed text-white py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
             aria-label={`Donate ${displayAmount} dollars`}
           >
             <AnimatePresence mode="wait">

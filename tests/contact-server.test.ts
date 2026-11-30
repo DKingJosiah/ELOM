@@ -17,6 +17,9 @@ describe('contact schema', () => {
       office: { label: 'Office', line1: '123 St', line2: 'City, ST' },
       phone: ['(123) 456-7890'],
       hours: { label: 'Hours', line1: 'Mon-Fri', line2: '9-5' },
+      social: [
+        { platform: 'Facebook', url: 'https://facebook.com/test' },
+      ],
     })
     expect(result.success).toBe(true)
   })

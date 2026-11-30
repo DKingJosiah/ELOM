@@ -48,14 +48,31 @@ guilt-driven or pity-driven framing.
 
 ## Design system
 
-### Palette (use these exact values — do not default to blue/green
-### "trust" colors or template gradients)
+### Palette (use these exact values — a strict 60 / 30 / 10 split.
+### Do not default to blue/green "trust" colors or template gradients)
 
-- Background (warm off-white): `#FAF7F2`
-- Primary text (warm charcoal, not pure black): `#1C1917`
-- Accent — clay/sienna (used for CTAs, sparingly): `#8B5E3C`
-- Accent — deep forest green (secondary CTA / hover states only): `#2F4538`
-- Accent — muted gold (hairline rules, icons only — never a fill): `#C9A876`
+- 60% — Neutral ground (backgrounds, page surface): `#E8ECEF`
+  (rgb 232 236 239)
+- 30% — Main — ocean teal (type, primary CTAs, dark sections): `#0F5560`
+  (rgb 15 85 96)
+- 10% — Accent — coral (small signals only: dots, ticks, badges,
+  progress, active markers): `#FF6A4D` (rgb 255 106 77)
+
+Derived tokens live in `src/globals.css`:
+
+- `surface` `#E8ECEF`, `surface-secondary` `#DFE5E9`,
+  `surface-tertiary` `#D2DBE1`, `surface-inverse` `#0F5560`
+- `text` `#0F5560`, `text-secondary` `#4E6A70`
+- `primary` `#0F5560` / `primary-hover` `#0B434C` — CTA fills only
+- `accent` `#0F5560` — links, icons, small text on light surfaces
+- `coral` `#FF6A4D` — never text on light; `coral-soft` `#FFE7E1` and
+  `coral-ink` `#B03A1E` are the accessible text-on-tint pair
+- `border` `#C2CFD6` (hairlines only, never a fill)
+
+Contrast rules: white text only on `primary`/`surface-inverse`
+(8.4:1). Coral is never used as body text on the neutral surface
+(2.4:1) — use `coral-ink` on `coral-soft` instead. Do not reintroduce
+gold or warm-off-white surfaces.
 
 ### Typography
 

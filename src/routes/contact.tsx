@@ -94,7 +94,7 @@ function Contact() {
 
             <div className="mt-10 space-y-6">
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent-light/50 flex items-center justify-center shrink-0 text-accent" aria-hidden="true">
+                <div className="w-10 h-10 rounded-xl bg-coral-soft flex items-center justify-center shrink-0 text-coral-ink" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M2 4l6 4 6-4" />
                     <rect x="1" y="3" width="14" height="10" rx="1.5" />
@@ -112,7 +112,7 @@ function Contact() {
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent-light/50 flex items-center justify-center shrink-0 text-accent" aria-hidden="true">
+                <div className="w-10 h-10 rounded-xl bg-coral-soft flex items-center justify-center shrink-0 text-coral-ink" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M14.5 11.5v2a1.5 1.5 0 01-1.5 1.5A12 12 0 011 3a1.5 1.5 0 011.5-1.5h2a1 1 0 011 .82l.5 2.5a1 1 0 01-.3.93L4.5 7.5a10 10 0 004 4l1.75-1.2a1 1 0 01.93-.3l2.5.5a1 1 0 01.82 1z" />
                   </svg>
@@ -131,7 +131,7 @@ function Contact() {
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-accent-light/50 flex items-center justify-center shrink-0 text-accent" aria-hidden="true">
+                <div className="w-10 h-10 rounded-xl bg-coral-soft flex items-center justify-center shrink-0 text-coral-ink" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                     <rect x="1" y="3" width="14" height="10" rx="2" />
                     <path d="M1 5l7 4 7-4" />
@@ -160,7 +160,7 @@ function Contact() {
           >
             {submitted ? (
               <div className="border hairline border-border rounded-2xl p-10 md:p-12 bg-surface text-center">
-                <div className="w-14 h-14 rounded-full bg-accent-light/50 flex items-center justify-center mx-auto text-accent" aria-hidden="true">
+                <div className="w-14 h-14 rounded-full bg-coral-soft flex items-center justify-center mx-auto text-coral-ink" aria-hidden="true">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
                     <path d="M22 4L12 14.01l-3-3" />
@@ -172,7 +172,7 @@ function Contact() {
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
-                  className="focus-ring mt-8 text-sm text-accent hover:text-accent-dark font-medium transition-colors"
+                  className="focus-ring mt-8 text-sm text-accent hover:text-primary-hover font-medium transition-colors"
                 >
                   Send another message
                 </button>
@@ -266,7 +266,7 @@ function Contact() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="focus-ring w-full mt-8 bg-text hover:bg-text/80 disabled:opacity-40 disabled:cursor-not-allowed text-white py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
+                className="focus-ring w-full mt-8 bg-coral hover:bg-coral-hover disabled:opacity-40 disabled:cursor-not-allowed text-white py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
               >
                 <span className="flex items-center justify-center gap-2">
                   {isSubmitting ? (

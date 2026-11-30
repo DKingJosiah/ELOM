@@ -56,7 +56,7 @@ function Home() {
       <section className="relative py-24 md:py-32 overflow-hidden">
         <div className="absolute inset-0 -z-10 opacity-20">
           <Img
-            src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?q=80&w=1920&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1920&auto=format&fit=crop"
             alt=""
             width={1920}
             height={1080}
@@ -114,7 +114,7 @@ function Home() {
                     {p.description}
                   </p>
                   <div className="flex items-center gap-3 mt-6">
-                    <span className="text-xs font-medium text-accent bg-accent-light/50 px-3 py-1 rounded-full">
+                    <span className="text-xs font-medium text-coral-ink bg-coral-soft px-3 py-1 rounded-full">
                       {p.impact}
                     </span>
                   </div>
@@ -143,7 +143,7 @@ function Home() {
             <div className="flex flex-wrap justify-center gap-4 mt-10">
               <Link
                 to="/donate"
-                className="focus-ring inline-flex items-center gap-2 bg-white text-text hover:bg-white/90 px-7 py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
+                className="focus-ring inline-flex items-center gap-2 bg-coral text-white hover:bg-coral-hover px-7 py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
               >
                 Make a donation
                 <svg width="12" height="12" viewBox="0 0 12 12" fill="none">

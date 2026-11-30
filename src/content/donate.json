@@ -3,7 +3,7 @@
   "subtitle": "Your gift supports mentoring, counseling, scholarships, and community outreach programs. Endless Love Outreach Ministry is a 501(c)(3) tax-exempt faith-based organization. Your donation is tax-deductible to the fullest extent of the law.",
   "amounts": [25, 50, 100, 250],
   "stripePaymentLink": "https://buy.stripe.com/REPLACE_ME",
-  "disclaimer": "Secure donations processed via Stripe. You&apos;ll receive a tax receipt via email. Endless Love Outreach Ministry is a 501(c)(3) organization. EIN pending.",
+  "disclaimer": "Secure donations processed via Stripe. You'll receive a tax receipt via email. Endless Love Outreach Ministry is a 501(c)(3) organization. EIN pending.",
   "otherWays": {
     "headline": "Other ways to give",
     "body": "To discuss corporate sponsorships, product donations, direct scholarship funding, or planned giving, please call us at (469) 734-3221."

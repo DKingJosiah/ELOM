@@ -45,7 +45,7 @@ function ProgramCard({
   }, [])
 
   return (
-    <div ref={ref} className="min-h-[80dvh] md:min-h-[85dvh] flex items-center py-8">
+    <div ref={ref} className="md:min-h-[85dvh] flex items-center py-8">
       <AnimatePresence>
         {show && (
           <motion.div
@@ -64,23 +64,24 @@ function ProgramCard({
                 className="w-full h-full transition-all duration-1000 hover:scale-105"
               />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1C1917]/90 via-[#1C1917]/40 to-transparent" />
-            <div className="absolute top-4 left-4" role="status" aria-label={`Program ${index + 1} of ${programs.length}`}>
-              <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-accent-light/80 bg-white/5 px-3 py-1 rounded-full backdrop-blur-sm">
+            <div className="p-6 md:p-10">
+              <span
+                className="text-[10px] font-semibold uppercase tracking-[0.2em] text-accent-light/80"
+                role="status"
+                aria-label={`Program ${index + 1} of ${programs.length}`}
+              >
                 Program {String(index + 1).padStart(2, '0')}
               </span>
-            </div>
-            <div className="absolute bottom-0 left-0 right-0 p-6 md:p-10">
-              <h2 className="display text-2xl md:text-4xl lg:text-5xl text-white max-w-2xl">
+              <h2 className="display text-2xl md:text-4xl lg:text-5xl text-white max-w-2xl mt-2">
                 {program.title}
               </h2>
               <p className="text-white/60 text-sm md:text-base mt-1 md:mt-2 max-w-xl font-medium">
                 {program.tagline}
               </p>
-              <p className="text-white/50 text-xs md:text-sm mt-3 leading-relaxed max-w-xl line-clamp-2 md:line-clamp-3">
+              <p className="text-white/50 text-xs md:text-sm mt-3 leading-relaxed max-w-xl md:line-clamp-3">
                 {program.description}
               </p>
-              <span className="inline-block mt-4 text-[11px] font-medium text-accent-light bg-white/10 px-3 py-1 rounded-full backdrop-blur-sm">
+              <span className="inline-block mt-4 text-[11px] font-medium text-accent-light bg-white/10 px-3 py-1 rounded-full">
                 {program.impact}
               </span>
             </div>
@@ -108,22 +109,12 @@ function Programs() {
         aria-valuemax={100}
       >
         <motion.div
-          className="h-full bg-accent"
+          className="h-full bg-coral"
           style={{ width: progress ? `${progress.get()}%` : '0%' }}
         />
       </motion.div>
 
       <section className="relative pt-24 pb-8 md:pt-32 md:pb-12 overflow-hidden">
-        <div className="absolute inset-0 -z-10">
-          <Img
-            src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?q=80&w=1920&auto=format&fit=crop"
-            alt=""
-            width={1920}
-            height={1080}
-            className="w-full h-full"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/40" />
-        </div>
         <div className="container-main">
           <motion.div
             initial="hidden"
@@ -168,7 +159,7 @@ function Programs() {
             </p>
             <Link
               to="/donate"
-              className="focus-ring inline-flex items-center gap-2 mt-8 bg-white text-text hover:bg-white/90 px-7 py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
+              className="focus-ring inline-flex items-center gap-2 mt-8 bg-coral text-white hover:bg-coral-hover px-7 py-3.5 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
             >
               Donate now
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none">

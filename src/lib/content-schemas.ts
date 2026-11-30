@@ -120,4 +120,10 @@ export const contactSchema = z.object({
     line1: z.string(),
     line2: z.string(),
   }),
+  social: z.array(
+    z.object({
+      platform: z.string(),
+      url: z.string().url(),
+    }),
+  ),
 })

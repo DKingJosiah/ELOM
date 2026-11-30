@@ -35,7 +35,7 @@ export function Navbar() {
     >
       <nav className="container-main flex items-center justify-between h-16 md:h-18" aria-label="Main navigation">
         <Link to="/" className="flex items-center gap-2" aria-label="Home">
-          <span className="w-2 h-2 rounded-full bg-accent" aria-hidden="true" />
+          <span className="w-2 h-2 rounded-full bg-coral" aria-hidden="true" />
           <span className="display text-lg font-medium text-text">ELOM</span>
         </Link>
 
@@ -55,7 +55,7 @@ export function Navbar() {
           ))}
           <Link
             to="/donate"
-            className="focus-ring ml-4 bg-accent hover:bg-accent-hover text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-all active:scale-[0.97]"
+            className="focus-ring ml-4 bg-coral hover:bg-coral-hover text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-all active:scale-[0.97]"
           >
             Donate
           </Link>
@@ -91,7 +91,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={springGentle}
-            className="md:hidden overflow-hidden border-t hairline border-border bg-white"
+            className="md:hidden overflow-hidden border-t hairline border-border bg-surface"
           >
             <div className="px-4 py-6 flex flex-col gap-2">
               {links.map((l) => (
@@ -111,7 +111,7 @@ export function Navbar() {
               <Link
                 to="/donate"
                 onClick={() => setOpen(false)}
-                className="focus-ring mt-2 bg-accent text-white text-center px-4 py-3 rounded-lg text-sm font-medium"
+                className="focus-ring mt-2 bg-coral hover:bg-coral-hover text-white text-center px-4 py-3 rounded-lg text-sm font-medium"
               >
                 Donate
               </Link>

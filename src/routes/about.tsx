@@ -80,7 +80,7 @@ function TeamCard({
 }) {
   return (
     <FadeIn delay={index * 0.06} y={20} className="group">
-      <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-surface-tertiary relative">
+      <div className="aspect-[4/5] rounded-2xl overflow-hidden bg-surface-tertiary">
         <Img
           src={member.image}
           alt={member.name}
@@ -88,16 +88,13 @@ function TeamCard({
           height={500}
           className="w-full h-full transition-all duration-700 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-text/60 via-transparent to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 p-5">
-          <h3 className="text-white text-sm font-semibold">{member.name}</h3>
-          <p
-            className="text-white/60 text-xs mt-0.5"
-            dangerouslySetInnerHTML={{ __html: member.role }}
-          />
-        </div>
       </div>
-      <p className="text-sm text-text-secondary mt-3 leading-relaxed line-clamp-3">
+      <h3 className="text-text text-sm font-semibold mt-3">{member.name}</h3>
+      <p
+        className="text-text-secondary text-xs mt-0.5"
+        dangerouslySetInnerHTML={{ __html: member.role }}
+      />
+      <p className="text-sm text-text-secondary mt-2 leading-relaxed line-clamp-3">
         {member.description}
       </p>
     </FadeIn>
@@ -233,7 +230,7 @@ function About() {
                         borderColor: 'var(--color-border)',
                       }}
                     >
-                      <div className="hidden md:block absolute left-[-5px] top-[26px] w-[10px] h-[10px] rounded-full bg-accent border-2 border-surface-secondary" />
+                      <div className="hidden md:block absolute left-[-5px] top-[26px] w-[10px] h-[10px] rounded-full bg-coral border-2 border-surface-secondary" />
                       <span className="text-sm font-semibold text-accent w-16 shrink-0 mt-px">
                         {t.year}
                       </span>

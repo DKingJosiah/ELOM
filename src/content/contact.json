@@ -1,5 +1,5 @@
 {
-  "headline": "We&apos;d love to hear from you",
+  "headline": "We’d love to hear from you",
   "subtitle": "Interested in volunteering, partnering, counseling, or learning more? Reach out and someone from our team will get back to you.",
   "office": {
     "label": "Office",
@@ -12,7 +12,25 @@
   ],
   "hours": {
     "label": "Hours",
-    "line1": "Monday &ndash; Friday",
-    "line2": "9:00 AM &ndash; 5:00 PM CST"
-  }
+    "line1": "Monday – Friday",
+    "line2": "9:00 AM – 5:00 PM CST"
+  },
+  "social": [
+    {
+      "platform": "Facebook",
+      "url": "https://facebook.com/endlessloveoutreach"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/endlessloveoutreach"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://youtube.com/@endlessloveoutreach"
+    },
+    {
+      "platform": "Twitter",
+      "url": "https://twitter.com/endlessloveoutreach"
+    }
+  ]
 }

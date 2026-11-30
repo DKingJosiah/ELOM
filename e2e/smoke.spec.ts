@@ -8,8 +8,8 @@ test('homepage renders hero stat', async ({ page }) => {
 test('donate page has amount buttons', async ({ page }) => {
   await page.goto('/donate')
   await expect(page.getByText('Choose an amount')).toBeVisible()
-  await expect(page.getByText('$25')).toBeVisible()
-  await expect(page.getByText('$50')).toBeVisible()
+  await expect(page.getByRole('button', { name: '$25', exact: true })).toBeVisible()
+  await expect(page.getByRole('button', { name: '$50', exact: true })).toBeVisible()
 })
 
 test('programs page has program cards', async ({ page }) => {
